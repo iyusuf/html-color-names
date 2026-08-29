@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iyusuf.github.io/html-color-names/sitemap.xml

@@ -4,7 +4,7 @@ description: Named HTML colors with Hex, RGB, and HSL values
 theme: minima
 ---
 
-# HTML Color Names
+A complete reference of named HTML colors, grouped by hue, with each color's hex code, RGB value, and HSL value shown alongside a live swatch.
 
 Source: [Color Names – HTML Color Codes](https://htmlcolorcodes.com/color-names/)
 

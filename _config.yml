@@ -1,3 +1,9 @@
 title: HTML Color Names
 description: Named HTML colors with Hex, RGB, and HSL values
 theme: minima
+url: "https://iyusuf.github.io"
+baseurl: "/html-color-names"
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
